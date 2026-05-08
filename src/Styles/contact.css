@@ -1,0 +1,503 @@
+
+/* ================= CONTACT SECTION ================= */
+
+.contact{
+  padding:120px 8%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  gap:60px;
+
+  position:relative;
+  overflow:hidden;
+}
+
+/* ================= BACKGROUND EFFECT ================= */
+
+.contact::before{
+  content:"";
+
+  position:absolute;
+
+  width:450px;
+  height:450px;
+
+  background:#7c3aed;
+
+  filter:blur(180px);
+
+  opacity:.10;
+
+  bottom:-150px;
+  left:-150px;
+
+  z-index:-1;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.contact-left{
+  flex:1;
+}
+
+.contact-left h2{
+  font-size:3.2rem;
+  line-height:1.2;
+
+  font-weight:800;
+
+  margin-bottom:24px;
+}
+
+.contact-left p{
+  color:#94a3b8;
+
+  font-size:1.05rem;
+  line-height:1.9;
+
+  max-width:500px;
+}
+
+/* ================= FORM ================= */
+
+.contact-form{
+  flex:1;
+
+  background:rgba(15,23,42,0.92);
+
+  border:1px solid rgba(255,255,255,0.06);
+
+  border-radius:30px;
+
+  padding:45px 35px;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:22px;
+
+  backdrop-filter:blur(12px);
+
+  transition:.4s ease;
+}
+
+/* FORM HOVER */
+
+.contact-form:hover{
+  border-color:rgba(124,58,237,0.45);
+
+  box-shadow:
+  0 18px 40px rgba(124,58,237,0.15);
+}
+
+/* ================= INPUT ================= */
+
+.contact-form input{
+  width:100%;
+
+  padding:17px 18px;
+
+  border-radius:16px;
+
+  border:1px solid rgba(255,255,255,0.08);
+
+  background:rgba(255,255,255,0.03);
+
+  color:white;
+
+  font-size:15px;
+
+  outline:none;
+
+  transition:.3s;
+}
+
+/* PLACEHOLDER */
+
+.contact-form input::placeholder{
+  color:#94a3b8;
+}
+
+/* INPUT FOCUS */
+
+.contact-form input:focus{
+  border-color:#7c3aed;
+
+  box-shadow:
+  0 0 0 4px rgba(124,58,237,0.15);
+}
+
+/* ================= BUTTON ================= */
+
+.contact-form button{
+  margin-top:10px;
+
+  padding:16px;
+
+  border:none;
+  border-radius:16px;
+
+  background:linear-gradient(
+    to right,
+    #7c3aed,
+    #9333ea
+  );
+
+  color:white;
+
+  font-size:16px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.4s ease;
+}
+
+/* BUTTON HOVER */
+
+.contact-form button:hover{
+  transform:translateY(-4px);
+
+  box-shadow:
+  0 12px 25px rgba(124,58,237,0.35);
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:950px){
+
+  .contact{
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:100px 6%;
+  }
+
+  .contact-left h2{
+    font-size:2.7rem;
+  }
+
+  .contact-left p{
+    margin:auto;
+  }
+
+  .contact-form{
+    width:100%;
+    max-width:650px;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+  .contact{
+    padding:80px 5%;
+    gap:40px;
+  }
+
+  .contact-left h2{
+    font-size:2rem;
+  }
+
+  .contact-left p{
+    font-size:.96rem;
+    line-height:1.8;
+  }
+
+  .contact-form{
+    padding:32px 22px;
+
+    border-radius:24px;
+  }
+
+  .contact-form input{
+    padding:15px 16px;
+
+    font-size:14px;
+
+    border-radius:14px;
+  }
+
+  .contact-form button{
+    padding:15px;
+
+    border-radius:14px;
+
+    font-size:15px;
+  }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media(max-width:380px){
+
+  .contact-left h2{
+    font-size:1.7rem;
+  }
+
+  .contact-form{
+    padding:26px 18px;
+  }
+
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact{
+  padding:120px 8%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  gap:70px;
+
+  position:relative;
+  overflow:hidden;
+}
+
+/* ================= GLOW EFFECT ================= */
+
+.contact::before{
+  content:"";
+
+  position:absolute;
+
+  width:450px;
+  height:450px;
+
+  background:#7c3aed;
+
+  filter:blur(180px);
+
+  opacity:.10;
+
+  bottom:-180px;
+  left:-150px;
+
+  z-index:-1;
+}
+
+/* ================= LEFT ================= */
+
+.contact-left{
+  flex:1;
+}
+
+.contact-tag{
+  display:inline-block;
+
+  padding:10px 18px;
+
+  border-radius:40px;
+
+  background:rgba(124,58,237,0.12);
+
+  border:1px solid rgba(124,58,237,0.25);
+
+  color:#c084fc;
+
+  font-size:14px;
+  font-weight:600;
+
+  margin-bottom:25px;
+}
+
+.contact-left h2{
+  font-size:3.2rem;
+
+  line-height:1.2;
+
+  font-weight:800;
+
+  margin-bottom:25px;
+}
+
+.contact-left p{
+  color:#94a3b8;
+
+  line-height:1.9;
+
+  font-size:1.05rem;
+
+  max-width:550px;
+}
+
+/* ================= RIGHT ================= */
+
+.contact-info{
+  flex:1;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:25px;
+}
+
+/* ================= CARD ================= */
+
+.info-card{
+  background:rgba(15,23,42,0.92);
+
+  border:1px solid rgba(255,255,255,0.06);
+
+  border-radius:28px;
+
+  padding:28px;
+
+  display:flex;
+  align-items:center;
+
+  gap:22px;
+
+  transition:.4s ease;
+
+  backdrop-filter:blur(10px);
+}
+
+.info-card:hover{
+  transform:translateY(-6px);
+
+  border-color:rgba(124,58,237,0.4);
+
+  box-shadow:
+  0 15px 35px rgba(124,58,237,0.18);
+}
+
+/* ================= ICON ================= */
+
+.info-icon{
+  width:65px;
+  height:65px;
+
+  min-width:65px;
+
+  border-radius:20px;
+
+  background:linear-gradient(
+    135deg,
+    #7c3aed,
+    #9333ea
+  );
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:white;
+}
+
+.info-icon svg{
+  width:28px;
+  height:28px;
+}
+
+/* ================= TEXT ================= */
+
+.info-card h3{
+  font-size:1.1rem;
+  font-weight:700;
+
+  margin-bottom:8px;
+}
+
+.info-card a,
+.info-card p{
+  color:#94a3b8;
+
+  text-decoration:none;
+
+  font-size:.98rem;
+
+  transition:.3s;
+}
+
+.info-card a:hover{
+  color:#c084fc;
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:950px){
+
+  .contact{
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:100px 6%;
+  }
+
+  .contact-left p{
+    margin:auto;
+  }
+
+  .contact-info{
+    width:100%;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+  .contact{
+    padding:80px 5%;
+  }
+
+  .contact-left h2{
+    font-size:2.2rem;
+  }
+
+  .contact-left p{
+    font-size:.96rem;
+  }
+
+  .info-card{
+    padding:22px 18px;
+
+    gap:16px;
+
+    text-align:left;
+  }
+
+  .info-icon{
+    width:55px;
+    height:55px;
+
+    min-width:55px;
+
+    border-radius:16px;
+  }
+
+  .info-icon svg{
+    width:24px;
+    height:24px;
+  }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media(max-width:380px){
+
+  .contact-left h2{
+    font-size:1.8rem;
+  }
+
+  .info-card{
+    flex-direction:column;
+
+    text-align:center;
+  }
+
+}
+

@@ -1,0 +1,192 @@
+/* ================= WHATSAPP FLOAT BUTTON ================= */
+
+.whatsapp-float{
+  position:fixed;
+
+  right:25px;
+  bottom:25px;
+
+  width:65px;
+  height:65px;
+
+  border-radius:50%;
+
+  background:#25D366;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:white;
+
+  text-decoration:none;
+
+  box-shadow:
+  0 10px 25px rgba(37,211,102,0.35);
+
+  z-index:999;
+
+  transition:.35s ease;
+
+  animation:whatsappPop 2.5s infinite;
+}
+
+/* ================= ICON ================= */
+
+.whatsapp-float svg{
+  font-size:38px;
+}
+
+/* ================= HOVER ================= */
+
+.whatsapp-float:hover{
+  transform:scale(1.1) translateY(-5px);
+
+  box-shadow:
+  0 14px 35px rgba(37,211,102,0.5);
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes whatsappPop{
+
+  0%{
+    transform:scale(1);
+  }
+
+  50%{
+    transform:scale(1.08);
+  }
+
+  100%{
+    transform:scale(1);
+  }
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:768px){
+
+  .whatsapp-float{
+    width:58px;
+    height:58px;
+
+    right:20px;
+    bottom:20px;
+  }
+
+  .whatsapp-float svg{
+    font-size:34px;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:480px){
+
+  .whatsapp-float{
+    width:54px;
+    height:54px;
+
+    right:16px;
+    bottom:16px;
+  }
+
+  .whatsapp-float svg{
+    font-size:30px;
+  }
+
+}
+
+/* ================= COLLAB BUTTON ================= */
+
+.collab-btn{
+  position:fixed;
+
+  right:25px;
+  bottom:105px;
+
+  padding:14px 22px;
+
+  border:none;
+  border-radius:50px;
+
+  background:linear-gradient(
+    135deg,
+    #7c3aed,
+    #a855f7
+  );
+
+  color:white;
+
+  font-size:15px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  z-index:999;
+
+  box-shadow:
+  0 10px 30px rgba(124,58,237,0.35);
+
+  transition:.35s ease;
+
+  animation:collabFloat 3s ease-in-out infinite;
+}
+
+/* ================= HOVER ================= */
+
+.collab-btn:hover{
+  transform:translateY(-5px) scale(1.05);
+
+  box-shadow:
+  0 15px 35px rgba(124,58,237,0.45);
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes collabFloat{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-8px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:768px){
+
+  .collab-btn{
+    right:20px;
+    bottom:92px;
+
+    padding:13px 20px;
+
+    font-size:14px;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:480px){
+
+  .collab-btn{
+    right:16px;
+    bottom:82px;
+
+    padding:12px 18px;
+
+    font-size:13px;
+  }
+
+}

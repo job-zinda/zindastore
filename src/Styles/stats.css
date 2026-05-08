@@ -1,0 +1,189 @@
+
+/* ================= STATS SECTION ================= */
+
+.stats{
+  padding:110px 8%;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(220px,1fr));
+
+  gap:30px;
+
+  position:relative;
+  overflow:hidden;
+}
+
+/* ================= BACKGROUND GLOW ================= */
+
+.stats::before{
+  content:"";
+
+  position:absolute;
+
+  width:450px;
+  height:450px;
+
+  background:#7c3aed;
+
+  filter:blur(180px);
+
+  opacity:.10;
+
+  top:-120px;
+  left:-120px;
+
+  z-index:-1;
+}
+
+/* ================= STAT BOX ================= */
+
+.stat-box{
+  background:rgba(15,23,42,0.92);
+
+  border:1px solid rgba(255,255,255,0.06);
+
+  border-radius:28px;
+
+  padding:45px 25px;
+
+  text-align:center;
+
+  transition:.45s ease;
+
+  position:relative;
+  overflow:hidden;
+
+  backdrop-filter:blur(12px);
+}
+
+/* HOVER EFFECT */
+
+.stat-box:hover{
+  transform:translateY(-10px);
+
+  border-color:rgba(124,58,237,0.45);
+
+  box-shadow:
+  0 18px 40px rgba(124,58,237,0.18);
+}
+
+/* INNER GLOW */
+
+.stat-box::before{
+  content:"";
+
+  position:absolute;
+
+  width:180px;
+  height:180px;
+
+  background:#7c3aed;
+
+  filter:blur(90px);
+
+  opacity:.08;
+
+  top:-60px;
+  right:-60px;
+
+  transition:.4s;
+}
+
+.stat-box:hover::before{
+  opacity:.16;
+}
+
+/* ================= NUMBER ================= */
+
+.stat-box h2{
+  font-size:3rem;
+  font-weight:800;
+
+  margin-bottom:12px;
+
+  background:linear-gradient(
+    to right,
+    #7c3aed,
+    #c084fc
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ================= LABEL ================= */
+
+.stat-box p{
+  color:#cbd5e1;
+
+  font-size:1rem;
+  font-weight:500;
+
+  letter-spacing:.5px;
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:900px){
+
+  .stats{
+    padding:90px 6%;
+
+    grid-template-columns:
+    repeat(2,1fr);
+  }
+
+  .stat-box{
+    padding:40px 22px;
+  }
+
+  .stat-box h2{
+    font-size:2.5rem;
+  }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+  .stats{
+    padding:75px 5%;
+
+    grid-template-columns:1fr;
+
+    gap:22px;
+  }
+
+  .stat-box{
+    border-radius:24px;
+
+    padding:35px 20px;
+  }
+
+  .stat-box h2{
+    font-size:2.2rem;
+  }
+
+  .stat-box p{
+    font-size:.95rem;
+  }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media(max-width:380px){
+
+  .stat-box h2{
+    font-size:2rem;
+  }
+
+  .stat-box{
+    padding:30px 18px;
+  }
+
+}
+

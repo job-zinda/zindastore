@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --primary:#7c3aed;
+  --secondary:#a855f7;
+  --dark:#0f172a;
+  --light:#ffffff;
+  --gray:#94a3b8;
+  --border:rgba(255,255,255,0.1);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#050816;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:linear-gradient(
+    to bottom,
+    #7c3aed,
+    #a855f7
+  );
+  border-radius:20px;
+}
+
+/* BUTTONS */
+
+.primary-btn{
+  background:linear-gradient(
+    135deg,
+    #7c3aed,
+    #a855f7
+  );
+
+  border:none;
+  padding:16px 32px;
+  border-radius:50px;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.primary-btn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 20px 40px rgba(124,58,237,.4);
+}
+
+.secondary-btn{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.2);
+  padding:16px 32px;
+  border-radius:50px;
+  color:white;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.secondary-btn:hover{
+  background:white;
+  color:black;
+}
