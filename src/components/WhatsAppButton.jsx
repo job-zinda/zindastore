@@ -5,7 +5,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function WhatsAppButton() {
 
   const whatsappLink =
-    "https://wa.me/message/XTRJLU7IXTBHI1";
+    "https://wa.me/message/RYCPJ3DL5JQGO1";
 
   return (
     

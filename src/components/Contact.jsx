@@ -73,8 +73,8 @@ export default function Contact() {
           <div>
             <h3>Email Address</h3>
 
-            <a href="mailto:jobzinda@gmail.com">
-              jobzinda@gmail.com
+            <a href="mailto:zindasupport@gmail.com">
+              zindasupport@gmail.com
             </a>
           </div>
 
