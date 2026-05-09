@@ -16,7 +16,7 @@ import App from "./App";
 
 import "aos/dist/aos.css";
 
-import "./styles/global.css";
+import "./Styles/global.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
